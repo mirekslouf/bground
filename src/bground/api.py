@@ -1026,7 +1026,7 @@ class Run:
         # (3) Run the method
         SMET.run(algorithm, xrange, **kwargs)
         
-        # (4) Return the final RestoreFromPoints object
+        # (4) Return the final SimpleFuncs object
         # (the data are auto-saved to bkg_file(s)
         # (BUT returning the object is useful to see/show/plot the data
         return(SMET)
@@ -1361,19 +1361,19 @@ class Help():
         
     def Baselines():
         '''
-        BGROUND printed help :: RestoreFromPoints
+        BGROUND printed help :: Baselines
         '''
         
-        # TODO: Jakub
+        # TODO: Jakub (not done) => Mirek
         print("TODO:  Jakub ...")        
 
 
     def Wavelets():
         '''
-        BGROUND printed help :: RestoreFromPoints
+        BGROUND printed help :: Wavelets
         '''
         
-        # TODO: 
+        # TODO: Adri (not done) => Mirek
         print("TODO: Adriana ...")
         
         

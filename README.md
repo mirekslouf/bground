@@ -22,8 +22,11 @@ Principle
 Installation
 ------------
 
-* Requirement: Python with sci-modules: numpy, matplotlib, scipy, pandas
-* `pip install bground` = standard installation, no other packages needed
+* Installation of `bground` is simple:
+	- `pip install bground`
+* Additional packages (auto-installed with bground if not present):
+	- Standard sci-libraries: `numpy`, `matplotlib`, `pandas`
+	- Additional libs: `pybaselines`
 
 
 Quick start
@@ -60,11 +63,11 @@ Versions of BGROUND
 * Version 1.0 = finalized version 1, fully working, and completely documented
 * Version 1.1 = prepared for multiple background subtraction algorithms
 * Version 1.2 = 3 bkg methods: InteractivePlot, RestoreFromPoints, SimpleFunc
-* Version 1.3 = 4 bkg methods (added: Baselines method with PyBaseLines algs)
+* Version 1.3 = 4 bkg methods (added: Baselines method with *pybaselines* algs)
 
 
 Acknowledgement
 ---------------
 
 The development was co-funded by TACR, program NCK,
-project [TN02000020](https://www.isibrno.cz/en/centre-advanced-electron-and-photonic-optics).
+project [TN02000020](https://starfos.tacr.cz/en/projekty/TN02000020).
