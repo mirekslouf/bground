@@ -22,7 +22,7 @@ Principle
 Installation
 ------------
 
-* Installation of `bground` is simple:
+* Installation of bground:
 	- `pip install bground`
 * Additional packages (auto-installed with bground if not present):
 	- Standard sci-libraries: `numpy`, `matplotlib`, `pandas`
